@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Milixir — Actually Dream</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Parallax sky layers -->
+<div class="sky" aria-hidden="true">
+  <div class="star-layer" id="starsFar"></div>
+  <div class="star-layer" id="starsMid"></div>
+  <div class="star-layer" id="starsNear"></div>
+  <div class="shooting-star ss-1"></div>
+  <div class="shooting-star ss-2"></div>
+</div>
+
+<!-- Travelling moon -->
+<div class="moon-traveller" id="moonTraveller" aria-hidden="true">
+  <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <filter id="moonGlow" x="-60%" y="-60%" width="220%" height="220%">
+        <feGaussianBlur stdDeviation="7" result="b"/>
+        <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+      </filter>
+    </defs>
+    <g filter="url(#moonGlow)">
+      <path d="M60 8a52 52 0 1 0 0 104A42 42 0 1 1 60 8Z" fill="#FFF6E8" transform="rotate(-24 60 60)"/>
+      <circle cx="42" cy="42" r="8" fill="#8436C8" opacity="0.4"/>
+      <circle cx="56" cy="72" r="5.5" fill="#8436C8" opacity="0.35"/>
+      <circle cx="38" cy="88" r="4" fill="#8436C8" opacity="0.3"/>
+    </g>
+  </svg>
+</div>
+
+<header class="nav">
+  <a class="nav-logo" href="#top">
+    <svg width="30" height="30" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="14" cy="14" r="12" fill="#8436C8"/>
+      <path d="M14 4.5A9.5 9.5 0 1 0 14 23.5c-2-1.6-3.2-4-3.2-6.7 0-4.6 3.5-8.4 8-9-1.4-2-3.7-3.3-4.8-3.3Z" fill="#FFF6E8"/>
+    </svg>
+    Milixir
+  </a>
+  <a class="nav-cta" href="#follow">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.9 2.9 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+    Follow the journey
+  </a>
+</header>
+
+<main id="top">
+
+  <!-- ACT 1: Hero -->
+  <section class="hero">
+    <div class="hero-inner reveal">
+      <p class="hero-kicker">A sleepy little milk company for people who are bad at sleeping</p>
+      <h1 class="hero-title">Actually<br><span>Dream.</span></h1>
+      <p class="hero-sub">Milixir is a lactose-free nighttime recovery milk for gamers, streamers, and creators — 15g of protein and a gentle wind-down stack in one dreamy little can. Coming 2027.</p>
+      <div class="social-row" id="follow">
+        <a class="social-btn tiktok" href="https://www.tiktok.com/@milixir" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.9 2.9 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          Follow on TikTok
+        </a>
+        <a class="social-btn twitch" href="https://www.twitch.tv/milixir" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0 1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
+          Follow on Twitch
+        </a>
+      </div>
+      <p class="hero-note">Built in public by one very tired founder. Watch it happen live.</p>
+    </div>
+    <div class="scroll-hint" aria-hidden="true">
+      <span>scroll into the night</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+    </div>
+  </section>
+
+  <!-- ACT 2: The Night Journey -->
+  <section class="journey">
+    <div class="beat" data-beat="1">
+      <div class="beat-card reveal">
+        <span class="beat-time">11:47 PM</span>
+        <h2>The stream's still live.</h2>
+        <p>Chat's popping off. One more game turns into three. You know tomorrow-you is going to pay for this — but tonight-you doesn't care.</p>
+      </div>
+    </div>
+
+    <div class="beat" data-beat="2">
+      <div class="beat-card reveal">
+        <span class="beat-time">1:20 AM</span>
+        <h2>You log off. Your brain doesn't.</h2>
+        <p>Screen's dark, mind's still sprinting. Energy drinks got you here — nothing's ever been built to get you back down.</p>
+      </div>
+    </div>
+
+    <div class="beat beat-reveal" data-beat="3">
+      <div class="beat-can reveal">
+        <div class="can-wrap" id="heroCan">
+          <svg class="can" viewBox="0 0 320 560" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="canBody" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#9B4FE0"/>
+                <stop offset="55%" stop-color="#8436C8"/>
+                <stop offset="100%" stop-color="#5C2494"/>
+              </linearGradient>
+              <linearGradient id="canShine" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+                <stop offset="20%" stop-color="#ffffff" stop-opacity="0.03"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <rect x="20" y="30" width="280" height="500" rx="40" fill="url(#canBody)"/>
+            <rect x="20" y="30" width="280" height="500" rx="40" fill="url(#canShine)"/>
+            <rect x="20" y="30" width="280" height="26" rx="13" fill="#3E1A6B"/>
+            <rect x="20" y="504" width="280" height="26" rx="13" fill="#3E1A6B"/>
+            <g fill="#FFF6E8">
+              <circle cx="55" cy="95" r="2.6"/><circle cx="252" cy="110" r="2"/>
+              <circle cx="80" cy="150" r="1.4"/><circle cx="235" cy="160" r="3"/>
+              <circle cx="60" cy="200" r="1.6"/><circle cx="270" cy="205" r="1.4"/>
+              <circle cx="48" cy="260" r="1.8"/><circle cx="245" cy="270" r="2.2"/>
+              <circle cx="95" cy="118" r="1.2"/><circle cx="210" cy="130" r="1.6"/>
+            </g>
+            <g transform="translate(160,120)">
+              <path d="M0,-34 A34,34 0 1 0 0,34 A26,26 0 1 1 0,-34 Z" fill="#FFF6E8"/>
+              <circle cx="-8" cy="-10" r="4.5" fill="#8436C8" opacity="0.55"/>
+              <circle cx="6" cy="6" r="3" fill="#8436C8" opacity="0.5"/>
+              <circle cx="-4" cy="14" r="2.4" fill="#8436C8" opacity="0.45"/>
+            </g>
+            <text x="160" y="215" text-anchor="middle" font-family="Nunito, sans-serif" font-size="13" font-weight="800" letter-spacing="2.5" fill="#FFF6E8">15g PROTEIN</text>
+            <text x="160" y="292" text-anchor="middle" font-family="Fredoka, sans-serif" font-size="48" font-weight="600" fill="#FFFFFF">Milixir</text>
+            <text x="160" y="322" text-anchor="middle" font-family="Nunito, sans-serif" font-size="15" font-weight="700" letter-spacing="1" fill="#E9D9FF">Chillax Bev</text>
+            <line x1="90" y1="347" x2="230" y2="347" stroke="#FFF6E8" stroke-opacity="0.35"/>
+            <text x="160" y="374" text-anchor="middle" font-family="Nunito, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.6" fill="#FFF6E8">LACTOSE-FREE NIGHTTIME RECOVERY</text>
+            <text x="160" y="470" text-anchor="middle" font-family="Nunito, sans-serif" font-size="11" font-weight="600" letter-spacing="1" fill="#D9C2F5">8 FL OZ (237 mL)</text>
+          </svg>
+        </div>
+      </div>
+      <div class="beat-card reveal">
+        <span class="beat-time">1:22 AM</span>
+        <h2>Crack open a Milixir.</h2>
+        <p>Cold milk energy, zero fridge required. Real dairy protein and a gentle calm-down stack — L-Theanine, GABA, and tart cherry — start walking your nervous system home.</p>
+      </div>
+    </div>
+
+    <div class="beat" data-beat="4">
+      <div class="beat-card reveal">
+        <span class="beat-time">Overnight</span>
+        <h2>The night shift works while you sleep.</h2>
+        <p>15g of slow-digesting dairy protein feeds recovery for hours. The tart cherry stack protects your body's own tryptophan so it can become serotonin and melatonin — naturally, no melatonin added.</p>
+      </div>
+    </div>
+
+    <div class="beat" data-beat="5">
+      <div class="beat-card beat-morning reveal">
+        <span class="beat-time">Tomorrow, 9:00 AM</span>
+        <h2>Tomorrow-you actually shows up.</h2>
+        <p>Recovered, functional, and ready to do it all again. That's the whole point.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACT 3: What's inside -->
+  <section class="inside">
+    <h2 class="section-title reveal">What's floating in there</h2>
+    <p class="section-sub reveal">A Nutrition-Facts-friendly stack. Nothing weird, nothing groggy.</p>
+    <div class="bubble-grid">
+      <div class="bubble reveal">
+        <div class="bubble-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+        <h3>L-Theanine</h3>
+        <p>Calm focus, quieter thoughts. The gentle off-switch for a racing brain.</p>
+      </div>
+      <div class="bubble reveal">
+        <div class="bubble-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg></div>
+        <h3>GABA</h3>
+        <p>Helps settle a wired nervous system after hours of screens and stimulation.</p>
+      </div>
+      <div class="bubble reveal">
+        <div class="bubble-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="15" r="5"/><circle cx="17" cy="17" r="4"/><path d="M9 10c0-4 2-7 6-8 0 0 3 1 4 4"/><path d="M15 2c-2 1-4 4-4 8"/></svg></div>
+        <h3>Tart Cherry</h3>
+        <p>Protects your natural melatonin pipeline instead of dosing you with it.</p>
+      </div>
+      <div class="bubble reveal">
+        <div class="bubble-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2h8"/><path d="M9 2v2.789a4 4 0 0 1-.672 2.219l-.656.984A4 4 0 0 0 7 10.212V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.789a4 4 0 0 0-.672-2.219l-.656-.984A4 4 0 0 1 15 4.788V2"/><path d="M7 15a6.472 6.472 0 0 1 5 0 6.47 6.47 0 0 0 5 0"/></svg></div>
+        <h3>Real Dairy Protein</h3>
+        <p>15g of lactose-free milk protein — overnight fuel for actual recovery.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACT 4: Story -->
+  <section class="story">
+    <div class="story-card reveal">
+      <h2>Made by one very tired founder</h2>
+      <p>Hi, I'm Trevor — Fresno State entrepreneurship student, dairy-farm kid, streamer, and professional stayer-upper. Milixir won $5,000 at the CMAB Dairy Innovation Competition, placed Top 8 of ~300 at the CEO Annual Conference, and is now being formulated for real at the Oregon State Food Innovation Center.</p>
+      <p>I'm building the whole thing in public — formulation fails, label drama, first production run, all of it. Come watch.</p>
+      <div class="social-row">
+        <a class="social-btn tiktok" href="https://www.tiktok.com/@milixir" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.9 2.9 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          TikTok
+        </a>
+        <a class="social-btn twitch" href="https://www.twitch.tv/milixir" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0 1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
+          Twitch
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2 class="section-title reveal">Sleepy questions</h2>
+    <div class="accordion reveal">
+      <div class="accordion-item">
+        <button class="accordion-trigger">When can I actually buy this?</button>
+        <div class="accordion-panel"><p>Pilot batch late 2026, real launch on TikTok Shop in March 2027. Following on TikTok or Twitch is genuinely the best way to know the second it drops.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger">Is there melatonin in it?</button>
+        <div class="accordion-panel"><p>Nope — that's on purpose. Milixir supports your body's own melatonin production instead of dosing you, so there's no next-day fog and it stays a normal food, not a supplement.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger">I'm lactose intolerant. Is this a trap?</button>
+        <div class="accordion-panel"><p>No trap — it's lactose-free real dairy. All the protein, none of the regret.</p></div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger">Does it need a fridge?</button>
+        <div class="accordion-panel"><p>Nope. It's shelf-stable — it lives happily next to your monitor until you're ready. (It does taste best cold, though.)</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="finale">
+    <div class="finale-inner reveal">
+      <h2>Join the night crew</h2>
+      <p>No spam, no newsletter guilt — just follow along and watch a milk company get built live.</p>
+      <div class="social-row">
+        <a class="social-btn tiktok big" href="https://www.tiktok.com/@milixir" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.9 2.9 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+          Follow on TikTok
+        </a>
+        <a class="social-btn twitch big" href="https://www.twitch.tv/milixir" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0 1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
+          Follow on Twitch
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Milixir LLC · Fresno &amp; Galt, California · Made with real California milk and questionable sleep schedules</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
