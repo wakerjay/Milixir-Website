@@ -505,7 +505,7 @@ button { cursor: pointer; }
   transition: max-height 0.35s var(--ease-out);
 }
 
-.accordion-item.is-open .accordion-panel { max-height: 220px; }
+.accordion-item.is-open .accordion-panel { max-height: 500px; }
 
 .accordion-panel p {
   color: var(--muted);

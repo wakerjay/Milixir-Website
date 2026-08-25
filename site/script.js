@@ -101,9 +101,18 @@ if (prefersReducedMotion) {
 const accordionItems = document.querySelectorAll('.accordion-item');
 accordionItems.forEach(item => {
   const trigger = item.querySelector('.accordion-trigger');
+  const panel = item.querySelector('.accordion-panel');
   trigger.addEventListener('click', () => {
     const isOpen = item.classList.contains('is-open');
-    accordionItems.forEach(i => i.classList.remove('is-open'));
-    if (!isOpen) item.classList.add('is-open');
+    accordionItems.forEach(i => {
+      i.classList.remove('is-open');
+      i.querySelector('.accordion-trigger').setAttribute('aria-expanded', 'false');
+      i.querySelector('.accordion-panel').setAttribute('aria-hidden', 'true');
+    });
+    if (!isOpen) {
+      item.classList.add('is-open');
+      trigger.setAttribute('aria-expanded', 'true');
+      panel.setAttribute('aria-hidden', 'false');
+    }
   });
 });
